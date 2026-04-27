@@ -1,34 +1,17 @@
 <?php loadPartial('head'); ?>
 <?php loadPartial('navbar'); ?>
 
-<section class="error-page">
-    <div class="error-wrap">
-        <div class="error-card">
-            <div class="error-icon-wrap">
-                <div class="error-icon-spin">
-                    <i class="fa fa-exclamation-circle"></i>
-                </div>
-            </div>
+<section class="container mx-auto text-center py-20">
+    <h1 class="text-6xl font-bold text-red-500">404</h1>
+    <h2 class="text-3xl font-semibold mt-4">Page Not Found</h2>
+    <p class="text-gray-600 mt-4">
+        Sorry, the page you are looking for does not exist.
+    </p>
 
-            <span class="error-badge">Error 404</span>
-            <h1 class="error-title">Page Not Found</h1>
-            <p class="error-text">
-                Sorry, the page you are looking for could not be found.
-            </p>
-
-            <div class="error-actions">
-                <a href="/WS03/Public/" class="btn error-btn-primary">
-                    <i class="fa fa-house"></i>
-                    Back to Home
-                </a>
-
-                <a href="/WS03/Public/listings" class="btn error-btn-secondary">
-                    <i class="fa fa-briefcase"></i>
-                    Browse Jobs
-                </a>
-            </div>
-        </div>
-    </div>
+    <a href="/" 
+       class="inline-block mt-6 bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded shadow">
+        Go Back Home
+    </a>
 </section>
 
 <?php loadPartial('footer'); ?>
