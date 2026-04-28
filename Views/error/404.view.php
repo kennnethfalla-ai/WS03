@@ -8,7 +8,7 @@
         Sorry, the page you are looking for does not exist.
     </p>
 
-    <a href="/" 
+    <a href="/WS03/Public/"
        class="inline-block mt-6 bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded shadow">
         Go Back Home
     </a>

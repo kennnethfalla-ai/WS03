@@ -74,9 +74,8 @@ public function put($uri, $controller)
     {
         http_response_code($httpCode);
         loadView("error/{$httpCode}");
-        exit;        
+        exit;
     }
-
 
 /**
  * ROUTE THE REQUEST 
