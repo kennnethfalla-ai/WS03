@@ -2,16 +2,8 @@
 loadPartial('head');
 loadPartial('navbar');
 loadPartial('showcase');
+loadPartial('topBanner');
 ?>
-
-<section class="top-banner">
-    <div class="container mx-auto max-w-6xl px-4">
-        <h2>Available Opportunities</h2>
-        <p>
-            Explore job openings from different categories and companies.
-        </p>
-    </div>
-</section>
 
 <section class="jobs-section">
     <div class="container mx-auto max-w-6xl px-4">
@@ -42,7 +34,7 @@ loadPartial('showcase');
                             <span class="job-location">New York</span>
                         </div>
                     </div>
-                    <a href="#" class="job-details-btn">View Details</a>
+                    <a href="/WS03/Public/listings/show" class="job-details-btn">View Details</a>
                 </div>
             </article>
 
@@ -64,7 +56,7 @@ loadPartial('showcase');
                             <span class="job-location">San Francisco</span>
                         </div>
                     </div>
-                    <a href="#" class="job-details-btn">View Details</a>
+                    <a href="/WS03/Public/listings/show" class="job-details-btn">View Details</a>
                 </div>
             </article>
 
@@ -86,7 +78,7 @@ loadPartial('showcase');
                             <span class="job-location">Los Angeles</span>
                         </div>
                     </div>
-                    <a href="#" class="job-details-btn">View Details</a>
+                    <a href="/WS03/Public/listings/show" class="job-details-btn">View Details</a>
                 </div>
             </article>
 
@@ -120,7 +112,7 @@ loadPartial('showcase');
                         </div>
                     </div>
 
-                    <a href="#" class="job-details-btn">View Details</a>
+                    <a href="/WS03/Public/listings/show" class="job-details-btn">View Details</a>
                 </div>
             </article>
 
@@ -154,7 +146,7 @@ loadPartial('showcase');
                         </div>
                     </div>
 
-                    <a href="#" class="job-details-btn">View Details</a>
+                    <a href="/WS03/Public/listings/show" class="job-details-btn">View Details</a>
                 </div>
             </article>
 
@@ -188,7 +180,7 @@ loadPartial('showcase');
                         </div>
                     </div>
 
-                    <a href="#" class="job-details-btn">View Details</a>
+                    <a href="/WS03/Public/listings/show" class="job-details-btn">View Details</a>
                 </div>
             </article>
         </div>

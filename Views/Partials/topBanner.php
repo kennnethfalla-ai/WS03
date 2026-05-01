@@ -1,8 +1,12 @@
-<section class="bg-blue-900 text-white py-6 text-center">
-    <div class="container mx-auto">
-        <h2 class="text-3xl font-semibold">Unlock Your Career Potential</h2>
-        <p class="text-lg mt-2">
-            Discover the perfect job opportunity for you.
+<section class="top-banner">
+    <div class="container mx-auto max-w-6xl px-4">
+        <span class="jobs-section-badge">
+            <i class="fa fa-compass"></i>
+            Career Opportunities
+        </span>
+        <h2>Unlock Your Career Potential</h2>
+        <p>
+            Discover the perfect job opportunity that matches your skills and aspirations.
         </p>
     </div>
 </section>

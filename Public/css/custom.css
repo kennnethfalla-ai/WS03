@@ -71,6 +71,7 @@ html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  height: 100%;
 }
 
 body {
@@ -79,6 +80,14 @@ body {
   background: var(--bg-primary);
   line-height: 1.5;
   letter-spacing: 0.015em;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main content wrapper */
+.main-content {
+  flex: 1 0 auto;
 }
 
 /* Typography Scale */
@@ -237,8 +246,7 @@ img {
 
 .btn-primary,
 .bg-yellow-500,
-.bg-blue-500,
-.nav-cta {
+.bg-blue-500 {
   background: var(--primary) !important;
   color: var(--text-on-dark) !important;
   box-shadow: var(--elevation-1);
@@ -253,6 +261,22 @@ img {
   background: var(--bg-card) !important;
   color: var(--text-primary) !important;
   border: 1px solid var(--border-default);
+}
+
+/* CLEAN CTA BUTTON */
+.nav-cta {
+  background: var(--text-on-dark) !important;
+  color: var(--primary) !important;
+  font-weight: 600 !important;
+  padding: 0.65rem 1.25rem !important;
+  box-shadow: var(--elevation-1) !important;
+  overflow: visible !important;
+}
+
+.nav-cta:hover {
+  background: var(--bg-primary) !important;
+  color: var(--primary-hover) !important;
+  box-shadow: var(--elevation-2) !important;
 }
 
 /* HERO - Hero Section */
@@ -416,11 +440,11 @@ img {
 .top-banner {
   padding: var(--spacing-2xl) var(--spacing-xl);
   text-align: center;
-  background: var(--bg-card);
+  background: transparent;
 }
 
 .top-banner h2 {
-  color: var(--text-primary);
+  color: var(--text-primary) !important;
   font-size: clamp(2rem, 4vw, 2.75rem);
   margin-bottom: var(--spacing-md);
 }
@@ -428,8 +452,19 @@ img {
 .top-banner p {
   max-width: 760px;
   margin: 0 auto;
-  color: var(--text-secondary);
+  color: var(--text-secondary) !important;
   font-size: 1.1rem;
+}
+
+.top-banner .jobs-section-badge {
+  background: var(--primary-light);
+  color: var(--primary-on-light);
+  backdrop-filter: none;
+}
+
+/* Override bg-blue-900 for top banner */
+.bg-blue-900.text-white.py-6.text-center {
+  background: transparent !important;
 }
 
 /* JOB SECTION - Cards */
@@ -800,10 +835,11 @@ textarea.form-input {
 /* FOOTER */
 .site-footer,
 footer {
-  margin-top: var(--spacing-2xl);
+  margin-top: auto;
   padding: var(--spacing-xl);
   background: var(--bg-card);
   border-top: 1px solid var(--border-default);
+  flex-shrink: 0;
 }
 
 .footer-grid {
@@ -988,6 +1024,11 @@ footer {
   .nav-cta {
     width: 100%;
     justify-content: center;
+    animation: none;
+  }
+
+  .nav-cta::before {
+    animation: none;
   }
 
   .hero-section {
@@ -1064,6 +1105,14 @@ footer {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  .nav-cta {
+    animation: none;
+  }
+
+  .nav-cta::before {
+    animation: none;
   }
 }
 

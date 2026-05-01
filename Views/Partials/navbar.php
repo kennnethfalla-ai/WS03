@@ -1,3 +1,4 @@
+<!-- navbar.php -->
 <header class="site-header">
     <div class="container mx-auto max-w-6xl px-4">
         <div class="header-inner">
