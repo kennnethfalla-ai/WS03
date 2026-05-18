@@ -20,11 +20,11 @@
         <?php loadPartial('message'); ?>
         
         <?php if (empty($listings)) : ?>
-        <div class="text-center" style="padding: var(--spacing-2xl);">
-            <i class="fas fa-search" style="font-size: 3rem; color: var(--text-tertiary); margin-bottom: var(--spacing-md);"></i>
-            <h3 style="margin-bottom: var(--spacing-sm);">No listings found</h3>
-            <p style="color: var(--text-secondary);">Try adjusting your search or browse all jobs.</p>
-            <a href="<?= url('/listings') ?>" class="btn btn-primary" style="margin-top: var(--spacing-lg); display: inline-block;">
+        <div class="text-center py-2xl">
+            <i class="fas fa-search text-3xl text-tertiary mb-md"></i>
+            <h3 class="mb-sm">No listings found</h3>
+            <p class="text-secondary">Try adjusting your search or browse all jobs.</p>
+            <a href="<?= url('/listings') ?>" class="btn btn-primary mt-lg inline-block">
                 View all jobs
             </a>
         </div>

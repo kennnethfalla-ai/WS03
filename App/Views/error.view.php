@@ -10,15 +10,15 @@
                 </div>
             </div>
             
-            <span class="error-badge">Error <?= isset($status) ? htmlspecialchars($status) : '404' ?></span>
-            <h1 class="error-title"><?= isset($status) && $status === '404' ? 'Page Not Found' : 'Access Denied' ?></h1>
-            <p class="error-text"><?= isset($message) ? htmlspecialchars($message) : 'The page you are looking for could not be found.' ?></p>
+            <span class="error-badge">Error <?= $status ?? '404' ?></span>
+            <h1 class="error-title"><?= ($status ?? '404') === '404' ? 'Page Not Found' : 'Access Denied' ?></h1>
+            <p class="error-text"><?= $message ?? 'The page you are looking for could not be found.' ?></p>
             
             <div class="error-actions">
-                <a href="/WS03/" class="btn error-btn-primary">
+                <a href="/WS03/Public/" class="btn error-btn-primary">
                     <i class="fas fa-home"></i> Back to Home
                 </a>
-                <a href="/WS03/listings" class="btn error-btn-secondary">
+                <a href="/WS03/Public/listings" class="btn error-btn-secondary">
                     <i class="fas fa-briefcase"></i> Browse Jobs
                 </a>
             </div>

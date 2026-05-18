@@ -33,8 +33,8 @@
         }
         
         public function route($uri, $method) {
-            // For debugging - remove after it works
-            // echo "Routing: $method $uri<br>";
+            // Remove /Public from URI if present
+            $uri = str_replace('/Public', '', $uri);
             
             // Check for method override
             if ($method === 'POST' && isset($_POST['_method'])) {
@@ -52,16 +52,13 @@
                 if (count($uriSegments) === count($routeSegments) && strtoupper($method) === strtoupper($route['method'])) {
                     
                     for ($i = 0; $i < count($routeSegments); $i++) {
-                        $routeSegment = $routeSegments[$i];
-                        $uriSegment = isset($uriSegments[$i]) ? $uriSegments[$i] : null;
-                        
-                        if ($routeSegment !== $uriSegment && !preg_match('/\{(.+?)\}/', $routeSegment)) {
+                        if ($routeSegments[$i] !== $uriSegments[$i] && !preg_match('/\{(.+?)\}/', $routeSegments[$i])) {
                             $match = false;
                             break;
                         }
                         
-                        if (preg_match('/\{(.+?)\}/', $routeSegment, $matches)) {
-                            $params[$matches[1]] = $uriSegment;
+                        if (preg_match('/\{(.+?)\}/', $routeSegments[$i], $matches)) {
+                            $params[$matches[1]] = $uriSegments[$i];
                         }
                     }
                     
@@ -86,7 +83,7 @@
                 }
             }
             
-            ErrorController::notFound('Page not found: ' . $method . ' ' . $uri);
+            ErrorController::notFound('Page not found');
         }
     }
 ?>
